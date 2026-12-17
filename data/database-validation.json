@@ -1,0 +1,15 @@
+{
+  "sqlite_integrity": "ok",
+  "foreign_key_violations": 0,
+  "entities": 1476,
+  "pngs": 1498,
+  "addon_relationships": 960,
+  "family_rarity_pairs": 20,
+  "alias_keys": 10891,
+  "sqlite_bytes": 2486272,
+  "javascript_tests": "passed",
+  "offline_export_consistency": "passed",
+  "bootstrap_version": "5.3.8",
+  "visual_browser_test": "not_run; Chromium binary unavailable",
+  "windows_desktop_build": "not_created_this_stage"
+}

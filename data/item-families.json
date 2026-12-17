@@ -1,0 +1,533 @@
+{
+  "schema_version": 1,
+  "families": [
+    {
+      "id": "item-family:toolbox",
+      "name_en": "Toolbox",
+      "name_es": "Caja de herramientas",
+      "item_type": "toolbox",
+      "image": "assets/Accesorios/Caja de herramientas/iconItems_toolbox.png",
+      "available_rarities": [
+        "common",
+        "uncommon",
+        "rare",
+        "veryrare"
+      ],
+      "outcomes": [
+        {
+          "id": "item-family:toolbox:common",
+          "item_id": "item-family:toolbox",
+          "rarity": "common",
+          "color": "#805737",
+          "rarity_name_es": "Común",
+          "original_game_ids": [
+            "Item_Camper_WornoutToolbox"
+          ],
+          "original_items": [
+            {
+              "id": "item:Item_Camper_WornoutToolbox",
+              "name_en": "Worn-out Tools",
+              "name_es": "Herramientas desgastadas"
+            }
+          ]
+        },
+        {
+          "id": "item-family:toolbox:uncommon",
+          "item_id": "item-family:toolbox",
+          "rarity": "uncommon",
+          "color": "#397C49",
+          "rarity_name_es": "Poco común",
+          "original_game_ids": [
+            "Item_Camper_Toolbox"
+          ],
+          "original_items": [
+            {
+              "id": "item:Item_Camper_Toolbox",
+              "name_en": "Toolbox",
+              "name_es": "Caja de herramientas"
+            }
+          ]
+        },
+        {
+          "id": "item-family:toolbox:rare",
+          "item_id": "item-family:toolbox",
+          "rarity": "rare",
+          "color": "#316DA8",
+          "rarity_name_es": "Raro",
+          "original_game_ids": [
+            "Item_Camper_CommodiousToolbox",
+            "Item_Camper_MechanicsToolbox"
+          ],
+          "original_items": [
+            {
+              "id": "item:Item_Camper_CommodiousToolbox",
+              "name_en": "Commodious Toolbox",
+              "name_es": "Caja de herramientas espaciosa"
+            },
+            {
+              "id": "item:Item_Camper_MechanicsToolbox",
+              "name_en": "Mechanic's Toolbox",
+              "name_es": "Caja de herramientas de mecánica"
+            }
+          ]
+        },
+        {
+          "id": "item-family:toolbox:veryrare",
+          "item_id": "item-family:toolbox",
+          "rarity": "veryrare",
+          "color": "#8059A3",
+          "rarity_name_es": "Muy raro",
+          "original_game_ids": [
+            "Item_Camper_AlexsToolbox",
+            "Item_Camper_EngineerToolbox"
+          ],
+          "original_items": [
+            {
+              "id": "item:Item_Camper_AlexsToolbox",
+              "name_en": "Alex's Toolbox",
+              "name_es": "Caja de herramientas de Alex"
+            },
+            {
+              "id": "item:Item_Camper_EngineerToolbox",
+              "name_en": "Engineer's Toolbox",
+              "name_es": "Caja de herramientas de ingeniería"
+            }
+          ]
+        }
+      ],
+      "representative_original_id": "item:Item_Camper_Toolbox",
+      "folder": "assets/Accesorios/Caja de herramientas",
+      "addons_directory": "assets/Accesorios/Caja de herramientas/Addons",
+      "addon_ids": [
+        "addon:Addon_Toolbox_007",
+        "addon:Addon_Toolbox_003",
+        "addon:ADDON_toolbox_cuttingwire",
+        "addon:Addon_Toolbox_004",
+        "addon:Addon_Toolbox_005",
+        "addon:Addon_Toolbox_008",
+        "addon:Addon_Toolbox_006",
+        "addon:Addon_Toolbox_001",
+        "addon:ADDON_toolbox_socketswivels",
+        "addon:ADDON_toolbox_springclamp",
+        "addon:Addon_Toolbox_002"
+      ]
+    },
+    {
+      "id": "item-family:flashlight",
+      "name_en": "Flashlight",
+      "name_es": "Linterna",
+      "item_type": "flashlight",
+      "image": "assets/Accesorios/Linterna/iconItems_flashlight.png",
+      "available_rarities": [
+        "uncommon",
+        "rare",
+        "veryrare"
+      ],
+      "outcomes": [
+        {
+          "id": "item-family:flashlight:uncommon",
+          "item_id": "item-family:flashlight",
+          "rarity": "uncommon",
+          "color": "#397C49",
+          "rarity_name_es": "Poco común",
+          "original_game_ids": [
+            "Item_Camper_Flashlight"
+          ],
+          "original_items": [
+            {
+              "id": "item:Item_Camper_Flashlight",
+              "name_en": "Flashlight",
+              "name_es": "Linterna"
+            }
+          ]
+        },
+        {
+          "id": "item-family:flashlight:rare",
+          "item_id": "item-family:flashlight",
+          "rarity": "rare",
+          "color": "#316DA8",
+          "rarity_name_es": "Raro",
+          "original_game_ids": [
+            "Item_Camper_Flashlight02"
+          ],
+          "original_items": [
+            {
+              "id": "item:Item_Camper_Flashlight02",
+              "name_en": "Sport Flashlight",
+              "name_es": "Linterna deportiva"
+            }
+          ]
+        },
+        {
+          "id": "item-family:flashlight:veryrare",
+          "item_id": "item-family:flashlight",
+          "rarity": "veryrare",
+          "color": "#8059A3",
+          "rarity_name_es": "Muy raro",
+          "original_game_ids": [
+            "Item_Camper_Flashlight03"
+          ],
+          "original_items": [
+            {
+              "id": "item:Item_Camper_Flashlight03",
+              "name_en": "Utility Flashlight",
+              "name_es": "Linterna multiusos"
+            }
+          ]
+        }
+      ],
+      "representative_original_id": "item:Item_Camper_Flashlight",
+      "folder": "assets/Accesorios/Linterna",
+      "addons_directory": "assets/Accesorios/Linterna/Addons",
+      "addon_ids": [
+        "addon:Addon_Flashlight_001",
+        "addon:Addon_Flashlight_003",
+        "addon:Addon_Flashlight_002",
+        "addon:ADDON_flashlight_highendsapphire",
+        "addon:ADDON_flashlight_intensehalogen",
+        "addon:Addon_Flashlight_008",
+        "addon:ADDON_flashlight_lonflifebattery",
+        "addon:Addon_Flashlight_007",
+        "addon:ADDON_flashlight_oddbulb",
+        "addon:Addon_Flashlight_005",
+        "addon:ADDON_flashlight_rubbergrip",
+        "addon:Addon_Flashlight_006",
+        "addon:Addon_Flashlight_004"
+      ]
+    },
+    {
+      "id": "item-family:medkit",
+      "name_en": "Med-kit",
+      "name_es": "Botiquín",
+      "item_type": "medkit",
+      "image": "assets/Accesorios/Botiquín/iconItems_firstAidKit.png",
+      "available_rarities": [
+        "common",
+        "uncommon",
+        "rare",
+        "veryrare"
+      ],
+      "outcomes": [
+        {
+          "id": "item-family:medkit:common",
+          "item_id": "item-family:medkit",
+          "rarity": "common",
+          "color": "#805737",
+          "rarity_name_es": "Común",
+          "original_game_ids": [
+            "Item_Camper_MedKit"
+          ],
+          "original_items": [
+            {
+              "id": "item:Item_Camper_MedKit",
+              "name_en": "Camping Aid Kit",
+              "name_es": "Botiquín de primeros auxilios de acampada"
+            }
+          ]
+        },
+        {
+          "id": "item-family:medkit:uncommon",
+          "item_id": "item-family:medkit",
+          "rarity": "uncommon",
+          "color": "#397C49",
+          "rarity_name_es": "Poco común",
+          "original_game_ids": [
+            "Item_Camper_MedKit02"
+          ],
+          "original_items": [
+            {
+              "id": "item:Item_Camper_MedKit02",
+              "name_en": "First Aid Kit",
+              "name_es": "Botiquín de primeros auxilios"
+            }
+          ]
+        },
+        {
+          "id": "item-family:medkit:rare",
+          "item_id": "item-family:medkit",
+          "rarity": "rare",
+          "color": "#316DA8",
+          "rarity_name_es": "Raro",
+          "original_game_ids": [
+            "Item_Camper_MedKit03"
+          ],
+          "original_items": [
+            {
+              "id": "item:Item_Camper_MedKit03",
+              "name_en": "Emergency Med-kit",
+              "name_es": "Botiquín de emergencia"
+            }
+          ]
+        },
+        {
+          "id": "item-family:medkit:veryrare",
+          "item_id": "item-family:medkit",
+          "rarity": "veryrare",
+          "color": "#8059A3",
+          "rarity_name_es": "Muy raro",
+          "original_game_ids": [
+            "Item_Camper_MedKit04"
+          ],
+          "original_items": [
+            {
+              "id": "item:Item_Camper_MedKit04",
+              "name_en": "Ranger Med-kit",
+              "name_es": "Botiquín de guardabosques"
+            }
+          ]
+        }
+      ],
+      "representative_original_id": "item:Item_Camper_MedKit02",
+      "folder": "assets/Accesorios/Botiquín",
+      "addons_directory": "assets/Accesorios/Botiquín/Addons",
+      "addon_ids": [
+        "addon:ADDON_medkit_abdominaldressing",
+        "addon:Addon_Medkit_008",
+        "addon:Addon_Medkit_001",
+        "addon:Addon_Medkit_004",
+        "addon:ADDON_medkit_gauzeroll",
+        "addon:Addon_Medkit_002",
+        "addon:Addon_Medkit_003",
+        "addon:ADDON_medkit_needleandthread",
+        "addon:Addon_Medkit_006",
+        "addon:ADDON_medkit_selfadherentwrap",
+        "addon:Addon_Medkit_005",
+        "addon:Addon_Medkit_007",
+        "addon:ADDON_medkit_surgicalsuture"
+      ]
+    },
+    {
+      "id": "item-family:key",
+      "name_en": "Key",
+      "name_es": "Llave",
+      "item_type": "key",
+      "image": "assets/Accesorios/Llave/iconItems_key.png",
+      "available_rarities": [
+        "common",
+        "uncommon",
+        "rare"
+      ],
+      "outcomes": [
+        {
+          "id": "item-family:key:common",
+          "item_id": "item-family:key",
+          "rarity": "common",
+          "color": "#805737",
+          "rarity_name_es": "Común",
+          "original_game_ids": [
+            "Item_Camper_BrokenKey"
+          ],
+          "original_items": [
+            {
+              "id": "item:Item_Camper_BrokenKey",
+              "name_en": "Broken Key",
+              "name_es": "Llave rota"
+            }
+          ]
+        },
+        {
+          "id": "item-family:key:uncommon",
+          "item_id": "item-family:key",
+          "rarity": "uncommon",
+          "color": "#397C49",
+          "rarity_name_es": "Poco común",
+          "original_game_ids": [
+            "Item_Camper_DullKey"
+          ],
+          "original_items": [
+            {
+              "id": "item:Item_Camper_DullKey",
+              "name_en": "Dull Key",
+              "name_es": "Llave deslustrada"
+            }
+          ]
+        },
+        {
+          "id": "item-family:key:rare",
+          "item_id": "item-family:key",
+          "rarity": "rare",
+          "color": "#316DA8",
+          "rarity_name_es": "Raro",
+          "original_game_ids": [
+            "Item_Camper_Key"
+          ],
+          "original_items": [
+            {
+              "id": "item:Item_Camper_Key",
+              "name_en": "Skeleton Key",
+              "name_es": "Llave esqueleto"
+            }
+          ]
+        }
+      ],
+      "representative_original_id": "item:Item_Camper_Key",
+      "folder": "assets/Accesorios/Llave",
+      "addons_directory": "assets/Accesorios/Llave/Addons",
+      "addon_ids": [
+        "addon:Addon_Key_005",
+        "addon:Addon_Key_008",
+        "addon:Addon_Key_001",
+        "addon:Addon_Key_004",
+        "addon:Addon_Key_006",
+        "addon:Addon_Key_002",
+        "addon:Addon_Key_003",
+        "addon:Addon_Key_WeddingRing",
+        "addon:Addon_Key_007"
+      ]
+    },
+    {
+      "id": "item-family:map",
+      "name_en": "Map",
+      "name_es": "Mapa",
+      "item_type": "map",
+      "image": "assets/Accesorios/Mapa/iconItems_map.png",
+      "available_rarities": [
+        "common",
+        "uncommon",
+        "rare"
+      ],
+      "outcomes": [
+        {
+          "id": "item-family:map:common",
+          "item_id": "item-family:map",
+          "rarity": "common",
+          "color": "#805737",
+          "rarity_name_es": "Común",
+          "original_game_ids": [
+            "Item_Camper_FadedMap"
+          ],
+          "original_items": [
+            {
+              "id": "item:Item_Camper_FadedMap",
+              "name_en": "Cryptic Map",
+              "name_es": "Mapa críptico"
+            }
+          ]
+        },
+        {
+          "id": "item-family:map:uncommon",
+          "item_id": "item-family:map",
+          "rarity": "uncommon",
+          "color": "#397C49",
+          "rarity_name_es": "Poco común",
+          "original_game_ids": [
+            "Item_Camper_BeigeMap"
+          ],
+          "original_items": [
+            {
+              "id": "item:Item_Camper_BeigeMap",
+              "name_en": "Scribbled Map",
+              "name_es": "Mapa garabateado"
+            }
+          ]
+        },
+        {
+          "id": "item-family:map:rare",
+          "item_id": "item-family:map",
+          "rarity": "rare",
+          "color": "#316DA8",
+          "rarity_name_es": "Raro",
+          "original_game_ids": [
+            "Item_Camper_RainbowMap"
+          ],
+          "original_items": [
+            {
+              "id": "item:Item_Camper_RainbowMap",
+              "name_en": "Annotated Map",
+              "name_es": "Mapa anotado"
+            }
+          ]
+        }
+      ],
+      "representative_original_id": "item:Item_Camper_BeigeMap",
+      "folder": "assets/Accesorios/Mapa",
+      "addons_directory": "assets/Accesorios/Mapa/Addons",
+      "addon_ids": [
+        "addon:Addon_Map_008",
+        "addon:Addon_Map_004",
+        "addon:Addon_Map_001",
+        "addon:Addon_Map_003",
+        "addon:Addon_Map_005",
+        "addon:Addon_Map_002",
+        "addon:Addon_Map_007",
+        "addon:Addon_Map_006",
+        "addon:Addon_Map_009"
+      ]
+    },
+    {
+      "id": "item-family:fogvial",
+      "name_en": "Fog Vial",
+      "name_es": "Vial de niebla",
+      "item_type": "fogvial",
+      "image": "assets/Accesorios/Vial de niebla/T_UI_iconItems_artisansFogVial.png",
+      "available_rarities": [
+        "common",
+        "uncommon",
+        "rare"
+      ],
+      "outcomes": [
+        {
+          "id": "item-family:fogvial:common",
+          "item_id": "item-family:fogvial",
+          "rarity": "common",
+          "color": "#805737",
+          "rarity_name_es": "Común",
+          "original_game_ids": [
+            "Item_Survivor_MakeshiftFogVial"
+          ],
+          "original_items": [
+            {
+              "id": "item:Item_Survivor_MakeshiftFogVial",
+              "name_en": "Apprentice's Fog Vial",
+              "name_es": "Frasco de niebla de aprendiz"
+            }
+          ]
+        },
+        {
+          "id": "item-family:fogvial:uncommon",
+          "item_id": "item-family:fogvial",
+          "rarity": "uncommon",
+          "color": "#397C49",
+          "rarity_name_es": "Poco común",
+          "original_game_ids": [
+            "Item_Survivor_PrototypeFogVial"
+          ],
+          "original_items": [
+            {
+              "id": "item:Item_Survivor_PrototypeFogVial",
+              "name_en": "Artisan's Fog Vial",
+              "name_es": "Frasco de niebla de artesano"
+            }
+          ]
+        },
+        {
+          "id": "item-family:fogvial:rare",
+          "item_id": "item-family:fogvial",
+          "rarity": "rare",
+          "color": "#316DA8",
+          "rarity_name_es": "Raro",
+          "original_game_ids": [
+            "Item_Survivor_VigosFogVial"
+          ],
+          "original_items": [
+            {
+              "id": "item:Item_Survivor_VigosFogVial",
+              "name_en": "Vigo's Fog Vial",
+              "name_es": "Frasco de niebla de Vigo"
+            }
+          ]
+        }
+      ],
+      "representative_original_id": "item:Item_Survivor_PrototypeFogVial",
+      "folder": "assets/Accesorios/Vial de niebla",
+      "addons_directory": "assets/Accesorios/Vial de niebla/Addons",
+      "addon_ids": [
+        "addon:Addon_FogVial_Amplifier",
+        "addon:Addon_FogVial_SlowRelease",
+        "addon:Addon_FogVial_DenseFogExtract",
+        "addon:Addon_FogVial_LargeVial",
+        "addon:Addon_FogVial_Accelerant"
+      ]
+    }
+  ]
+}

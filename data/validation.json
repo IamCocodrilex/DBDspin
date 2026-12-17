@@ -1,0 +1,662 @@
+{
+  "catalog_version": "0.4.0",
+  "record_count": 1476,
+  "physical_pngs": 1498,
+  "record_counts": {
+    "characters": 100,
+    "perks": 327,
+    "items": 6,
+    "addons": 960,
+    "offerings": 83
+  },
+  "counts_by_role": {
+    "killer": {
+      "characters": 45,
+      "perks": 148,
+      "addons": 900,
+      "items": 0,
+      "offerings": 55
+    },
+    "survivor": {
+      "characters": 55,
+      "perks": 179,
+      "addons": 60,
+      "items": 6,
+      "offerings": 60
+    }
+  },
+  "unique_item_families": 6,
+  "valid_family_rarity_pairs": 20,
+  "removed_nonregular_records": [
+    {
+      "id": "addon:Addon_Killer_Halloween2020",
+      "category": "addons",
+      "role": "killer",
+      "name_en": "Blight Serum",
+      "name_es": "Suero del Deterioro",
+      "reason": "event_crosschecked_wiki",
+      "source_path": "Icons/ItemAddons/Zambia/iconAddon_blightedSerum.png"
+    },
+    {
+      "id": "addon:Addon_Flashlight_BrokenBulb",
+      "category": "addons",
+      "role": "survivor",
+      "name_en": "Broken Bulb",
+      "name_es": "Bombilla rota",
+      "reason": "event_crosschecked_wiki",
+      "source_path": "Icons/ItemAddons/Zambia/iconAddon_brokenFlashlightBulb.png"
+    },
+    {
+      "id": "addon:Addon_Medkit_BlightedSyringe",
+      "category": "addons",
+      "role": "survivor",
+      "name_en": "Refined Serum",
+      "name_es": "Suero refinado",
+      "reason": "event_crosschecked_wiki",
+      "source_path": "Icons/ItemAddons/Zambia/iconAddon_blightedSyringe.png"
+    },
+    {
+      "id": "offering:Halloween2022Offering",
+      "category": "offerings",
+      "role": "both",
+      "name_en": "Arcane Dowsing Rod",
+      "name_es": "Vara de zahorí arcana",
+      "reason": "event_crosschecked_wiki",
+      "source_path": "Icons/Favors/Halloween2022/iconFavors_ArcaneDowsingRod.png"
+    },
+    {
+      "id": "offering:SummerOffering",
+      "category": "offerings",
+      "role": "both",
+      "name_en": "BBQ Invitation",
+      "name_es": "Invitación a barbacoa",
+      "reason": "event_or_special_or_retired",
+      "source_path": "Icons/Favors/Summer/iconFavors_bbqInvitation.png"
+    },
+    {
+      "id": "offering:Spring2024Offering",
+      "category": "offerings",
+      "role": "both",
+      "name_en": "Bloodshot Eye",
+      "name_es": "Ojo sanguinolento",
+      "reason": "event_or_special_or_retired",
+      "source_path": "Icons/Favors/Spring/iconFavors_bloodshotEye.png"
+    },
+    {
+      "id": "offering:Anniversary2025Offering",
+      "category": "offerings",
+      "role": "both",
+      "name_en": "Coconut Scream Pie",
+      "name_es": "Pastel de coco gritón",
+      "reason": "event_or_special_or_retired",
+      "source_path": "Icons/Favors/Anniversary/T_UI_iconsFavors_9thAnniversary.png"
+    },
+    {
+      "id": "offering:Halloween2021Offering",
+      "category": "offerings",
+      "role": "both",
+      "name_en": "Cursed Seed",
+      "name_es": "Semilla maldita",
+      "reason": "event_or_special_or_retired",
+      "source_path": "Icons/Favors/Halloween2021/iconFavors_CursedSeed.png"
+    },
+    {
+      "id": "offering:Anniversary2022Offering",
+      "category": "offerings",
+      "role": "both",
+      "name_en": "Frightful Flan",
+      "name_es": "Flan aterrador",
+      "reason": "event_or_special_or_retired",
+      "source_path": "Icons/Favors/Anniversary/iconsFavors_6thAnniversary.png"
+    },
+    {
+      "id": "offering:Anniversary2020Offering",
+      "category": "offerings",
+      "role": "both",
+      "name_en": "Ghastly Gateau",
+      "name_es": "Tarta fantasmagórica",
+      "reason": "event_or_special_or_retired",
+      "source_path": "Icons/Favors/Anniversary/iconFavors_4thAnniversary.png"
+    },
+    {
+      "id": "offering:Anniversary2019Offering",
+      "category": "offerings",
+      "role": "both",
+      "name_en": "Gruesome Gateau",
+      "name_es": "Tarta horripilante",
+      "reason": "event_or_special_or_retired",
+      "source_path": "Icons/Favors/Anniversary/iconFavors_gruesomeGateau.png"
+    },
+    {
+      "id": "offering:Winter2024Offering",
+      "category": "offerings",
+      "role": "both",
+      "name_en": "MISTLE TOES",
+      "name_es": "MUERDÉDAGO",
+      "reason": "event_or_special_or_retired",
+      "source_path": "Icons/Favors/Gelato/iconsFavors_Winter.png"
+    },
+    {
+      "id": "offering:HalloweenOffering",
+      "category": "offerings",
+      "role": "both",
+      "name_en": "Pustula Petals",
+      "name_es": "Pétalos de pústula",
+      "reason": "event_or_special_or_retired",
+      "source_path": "Icons/Favors/Halloween/iconFavors_pustulaPetals.png"
+    },
+    {
+      "id": "offering:RedMoney",
+      "category": "offerings",
+      "role": "both",
+      "name_en": "Red Envelope",
+      "name_es": "Sobre rojo",
+      "reason": "event_or_special_or_retired",
+      "source_path": "Icons/Favors/LunarNewYear/iconFavors_redMoneyPacket.png"
+    },
+    {
+      "id": "offering:Anniversary2021Offering",
+      "category": "offerings",
+      "role": "both",
+      "name_en": "Sacrificial Cake",
+      "name_es": "Tarta sacrificial",
+      "reason": "event_or_special_or_retired",
+      "source_path": "Icons/Favors/Anniversary/iconsFavors_5thAnniversary.png"
+    },
+    {
+      "id": "offering:Anniversary2024Offering",
+      "category": "offerings",
+      "role": "both",
+      "name_en": "SCREECH COBBLER",
+      "name_es": "PASTEL CHILLÓN",
+      "reason": "event_or_special_or_retired",
+      "source_path": "Icons/Favors/Anniversary/iconsFavors_8thAnniversary.png"
+    },
+    {
+      "id": "offering:StrodeRealtyKey",
+      "category": "offerings",
+      "role": "both",
+      "name_en": "Strode Realty Key",
+      "name_es": "Llave de la inmobiliaria Strode",
+      "reason": "event_or_special_or_retired",
+      "source_path": "Icons/Favors/DLC2/iconFavors_strodeRealtyKey.png"
+    },
+    {
+      "id": "offering:Anniversary2023Offering",
+      "category": "offerings",
+      "role": "both",
+      "name_en": "TERRORMISU",
+      "name_es": "TERRORMISÚ",
+      "reason": "event_or_special_or_retired",
+      "source_path": "Icons/Favors/Anniversary/iconsFavors_7thAnniversary.png"
+    },
+    {
+      "id": "offering:Anniversary2026Offering",
+      "category": "offerings",
+      "role": "both",
+      "name_en": "Toothy Torte",
+      "name_es": "Tarta dentada",
+      "reason": "event_or_special_or_retired",
+      "source_path": "Icons/Favors/Anniversary/T_UI_iconsFavors_10thAnniversary.png"
+    },
+    {
+      "id": "offering:CypressMementoMori",
+      "category": "offerings",
+      "role": "killer",
+      "name_en": "Cypress Memento Mori",
+      "name_es": "Memento mori de ciprés",
+      "reason": "event_or_special_or_retired",
+      "source_path": "Icons/Favors/iconFavors_momentoMoriCypress.png"
+    },
+    {
+      "id": "offering:local_shroudOfBindingLegacy",
+      "category": "offerings",
+      "role": "survivor",
+      "name_en": "Shroud of Binding",
+      "name_es": "Velo de unión",
+      "reason": "event_or_special_or_retired",
+      "source_path": "Icons/Favors/iconFavors_shroudOfBinding.png"
+    },
+    {
+      "id": "item:local_poisonanniversary2026",
+      "category": "items",
+      "role": "killer",
+      "name_en": "Poison",
+      "name_es": "Veneno",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Anniversary/T_UI_iconItems_poison_anniversary2026.png"
+    },
+    {
+      "id": "item:Item_Camper_Medkit05",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "All Hallows' Eve Lunchbox",
+      "name_es": "Fiambrera de Halloween",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Halloween/iconItems_medkitHalloween.png"
+    },
+    {
+      "id": "item:Item_Camper_Flashlight_Anniversary2020",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Anniversary Flashlight",
+      "name_es": "Linterna de aniversario",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Anniversary/iconItems_flashlight_anniversary2020.png"
+    },
+    {
+      "id": "item:Item_Camper_Medkit_Anniversary2020",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Anniversary Med-kit",
+      "name_es": "Botiquín de aniversario",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Anniversary/iconItems_medkit_anniversary2020.png"
+    },
+    {
+      "id": "item:Item_Camper_AnniversaryToolbox",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Anniversary Toolbox",
+      "name_es": "Caja de herramientas de aniversario",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Anniversary/iconItems_toolbox_anniversary2021.png"
+    },
+    {
+      "id": "item:Item_Camper_Flashlight_Anniversary2026",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Banquet Flashlight",
+      "name_es": "Linterna de banquete",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Anniversary/T_UI_iconItems_flashlight_anniversary2026.png"
+    },
+    {
+      "id": "item:Item_Camper_Medkit_Anniversary2026",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Banquet Med-Kit",
+      "name_es": "Botiquín de banquete",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Anniversary/T_UI_iconItems_medkit_anniversary2026.png"
+    },
+    {
+      "id": "item:Item_Camper_Toolbox_Anniversary2026",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Banquet Toolbox",
+      "name_es": "Caja de herramientas de banquete",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Anniversary/T_UI_iconItems_toolbox_anniversary2026.png"
+    },
+    {
+      "id": "item:Item_Camper_JerryCan_Spring2025",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Blood Can",
+      "name_es": "Bidón de sangre",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Spring/T_UI_iconItems_LimitedJerryCan.png"
+    },
+    {
+      "id": "item:Item_Camper_Map_Spring2024",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Bloodsense Map",
+      "name_es": "Mapa de sentido sangriento",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Spring/iconItems_bloodMap.png"
+    },
+    {
+      "id": "item:local_calamarismokebomb",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Calamari Smoke Bomb",
+      "name_es": "Bomba de humo de calamar",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Modifier/iconItems_calamariSmokeBomb.png"
+    },
+    {
+      "id": "item:Item_Camper_Firecracker_Chinese",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Chinese Firecracker",
+      "name_es": "Petardos chinos",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/iconItems_chineseFirecracker.png"
+    },
+    {
+      "id": "item:Item_Camper_K32Emp",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "EMP",
+      "name_es": "PEM",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Limited/iconItems_LimitedEMP.png"
+    },
+    {
+      "id": "item:Item_Camper_K36MagicItem_VecnaEye",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Eye Of Vecna",
+      "name_es": "Ojo de Vecna",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Limited/iconItems_LimitedVecnaEye.png"
+    },
+    {
+      "id": "item:Item_Camper_LunarToolbox",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Festive Toolbox",
+      "name_es": "Caja de herramientas festiva",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/LunarEvent/iconItems_toolboxLunar.png"
+    },
+    {
+      "id": "item:local_fireflylantern",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Firefly Lantern",
+      "name_es": "Farol de luciérnagas",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Modifier/iconItems_fireflyLantern.png"
+    },
+    {
+      "id": "item:Item_Camper_K29InfectionRemover",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "First Aid Spray",
+      "name_es": "Spray de primeros auxilios",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Limited/iconItems_LimitedStabilizingSpray.png"
+    },
+    {
+      "id": "item:Item_Camper_Firecracker_Flashbang",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Flash Grenade",
+      "name_es": "Granada",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Limited/iconItems_flashbangGrenade.png"
+    },
+    {
+      "id": "item:local_limitedfragilemirror",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Fragile Mirror",
+      "name_es": "Espejo frágil",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Limited/iconItems_LimitedFragileMirror.png"
+    },
+    {
+      "id": "item:Item_Survivor_K41Mushroom",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Glowing Fungus",
+      "name_es": "Hongo brillante",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Limited/T_UI_iconItems_LimitedMushroom.png"
+    },
+    {
+      "id": "item:Item_Camper_K36MagicItem_VecnaHand",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Hand Of Vecna",
+      "name_es": "Mano de Vecna",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Limited/iconItems_LimitedVecnaHand.png"
+    },
+    {
+      "id": "item:local_keycard",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Keycard",
+      "name_es": "Tarjeta",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Limited/iconItems_Keycard.png"
+    },
+    {
+      "id": "item:Item_LamentConfiguration",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Lament Configuration",
+      "name_es": "Configuración del Lamento",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Limited/iconItems_LimitedLamentConfiguration.png"
+    },
+    {
+      "id": "item:local_tuihudumgsurvivormagicitemsboots",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Magic Item: Boots",
+      "name_es": "Objeto mágico: Botas",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/MagicItems/Churros/T_UI_hud_umg_survivorMagicItems_Boots.png"
+    },
+    {
+      "id": "item:local_tuihudumgsurvivormagicitemsbracers",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Magic Item: Bracers",
+      "name_es": "Objeto mágico: Brazales",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/MagicItems/Churros/T_UI_hud_umg_survivorMagicItems_Bracers.png"
+    },
+    {
+      "id": "item:local_tuihudumgsurvivormagicitemsdispellingsphere",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Magic Item: Dispelling Sphere",
+      "name_es": "Objeto mágico: Esfera disipadora",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/MagicItems/Churros/T_UI_hud_umg_survivorMagicItems_DispellingSphere.png"
+    },
+    {
+      "id": "item:local_tuihudumgsurvivormagicitemsvecnaeye",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Magic Item: Eye of Vecna",
+      "name_es": "Objeto mágico: Ojo de Vecna",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/MagicItems/Churros/T_UI_hud_umg_survivorMagicItems_VecnaEye.png"
+    },
+    {
+      "id": "item:local_tuihudumgsurvivormagicitemsflightofthedamned",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Magic Item: Flight of the Damned",
+      "name_es": "Objeto mágico: Vuelo de los condenados",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/MagicItems/Churros/T_UI_hud_umg_survivorMagicItems_FlightoftheDamned.png"
+    },
+    {
+      "id": "item:local_tuihudumgsurvivormagicitemsfly",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Magic Item: Fly",
+      "name_es": "Objeto mágico: Volar",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/MagicItems/Churros/T_UI_hud_umg_survivorMagicItems_Fly.png"
+    },
+    {
+      "id": "item:local_tuihudumgsurvivormagicitemsvecnahand",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Magic Item: Hand of Vecna",
+      "name_es": "Objeto mágico: Mano de Vecna",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/MagicItems/Churros/T_UI_hud_umg_survivorMagicItems_VecnaHand.png"
+    },
+    {
+      "id": "item:local_tuihudumgsurvivormagicitemsmagehand",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Magic Item: Mage Hand",
+      "name_es": "Objeto mágico: Mano de mago",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/MagicItems/Churros/T_UI_hud_umg_survivorMagicItems_MageHand.png"
+    },
+    {
+      "id": "item:Item_Camper_Flashlight_Anniversary2022",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Masquerade Flashlight",
+      "name_es": "Linterna de mascarada",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Anniversary/iconItems_flashlight_anniversary2022.png"
+    },
+    {
+      "id": "item:Item_Camper_Medkit_Anniversary2022",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Masquerade Med-Kit",
+      "name_es": "Botiquín de mascarada",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Anniversary/iconItems_medkit_anniversary2022.png"
+    },
+    {
+      "id": "item:Item_Camper_Toolbox_Anniversary2022",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Masquerade Toolbox",
+      "name_es": "Caja de herramientas de mascarada",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Anniversary/iconItems_toolbox_anniversary2022.png"
+    },
+    {
+      "id": "item:local_modifierlantern",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Modifier Lantern",
+      "name_es": "Farol de modificador",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Modifier/iconItems_modifierLantern.png"
+    },
+    {
+      "id": "item:Item_FragileObject",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Pocket Mirror",
+      "name_es": "Espejo de bolsillo",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Limited/iconItems_LimitedRepairedMirror.png"
+    },
+    {
+      "id": "item:Item_Camper_K33Turret",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Remote Flame Turret",
+      "name_es": "Torreta lanzallamas a distancia",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Limited/iconItems_LimitedTurret.png"
+    },
+    {
+      "id": "item:Item_Survivor_K044Artifact",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Searcher's Pendant",
+      "name_es": "Colgante de buscador",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Limited/T_UI_iconItems_LimitedExileArtifact.png"
+    },
+    {
+      "id": "item:Item_Camper_Firecracker_Anniversary2019",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Third Year Party Starter",
+      "name_es": "Petardo del tercer aniversario",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Anniversary/iconItems_partyPopper.png"
+    },
+    {
+      "id": "item:Item_Camper_ContaminationSerum",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Vaccine",
+      "name_es": "Vacuna",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Limited/iconItems_LimitedItemVaccine.png"
+    },
+    {
+      "id": "item:local_limitedvhstape",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "VHS Tape",
+      "name_es": "Cinta de VHS",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Limited/iconItems_LimitedVhsTape.png"
+    },
+    {
+      "id": "item:Item_Camper_VoidBomb_Halloween2024",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Void Crystal",
+      "name_es": "Cristal del vacío",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Halloween/iconItems_voidCrystal.png"
+    },
+    {
+      "id": "item:Item_Camper_Flashlight04",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Will O' Wisp",
+      "name_es": "Fuego fatuo",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/Halloween/iconItems_flashlightHalloween.png"
+    },
+    {
+      "id": "item:Item_Camper_Firecracker_WinterEvent",
+      "category": "items",
+      "role": "survivor",
+      "name_en": "Winter Party Starter",
+      "name_es": "Petardo invernal",
+      "reason": "event_special_or_nonselected_item",
+      "source_path": "Icons/Items/WinterEvent/iconItems_winterEventFirecracker.png"
+    }
+  ],
+  "item_merge_counts": {
+    "standard_original_items": 22,
+    "result_families": 6
+  },
+  "tests": {
+    "every_retained_png_byte_exact": true,
+    "no_broken_image_references": true,
+    "same_45_killer_addon_sets": true,
+    "6_item_families": true,
+    "only_real_rarity_pairs": true,
+    "survivor_accessory_compatibility_checked_for_all_standard_item_versions": true,
+    "no_duplicate_ids_in_pools": true,
+    "old_records_accounted_for": true,
+    "excluded_special_and_event_resources_from_item_addon_offering_pools": true,
+    "case_insensitive_paths_unique": true,
+    "all_100_characters_have_3_requested_subfolders": true,
+    "all_png_paths_updated": true,
+    "no_duplicate_survivor_addon_images": true,
+    "all_six_accessory_families_at_root": true
+  },
+  "limitations": "API localized dataset from previous package; special/event exclusions corrected where wiki flagged mismatches. Colors are approximate custom hex values, not extracted game palette. Killer powers fixed by power_id; power icons are not newly included. Perk variants from v0.2.0 remain.",
+  "layout": {
+    "top_asset_folders": [
+      "Accesorios",
+      "Killers",
+      "Survivors",
+      "Ofrendas"
+    ],
+    "character_subfolders": [
+      "Foto",
+      "Perks",
+      "Addons"
+    ],
+    "survivor_addons_reference_files": 55,
+    "accessory_families": [
+      "Caja de herramientas",
+      "Linterna",
+      "Botiquín",
+      "Llave",
+      "Mapa",
+      "Vial de niebla"
+    ],
+    "moved_png_count": 167,
+    "physical_pngs_unchanged": 1498
+  }
+}

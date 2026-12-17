@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "rarities": {
+    "common": {
+      "name_en": "Common",
+      "name_es": "Común",
+      "folder": "01-Comun",
+      "color_name_es": "Marrón",
+      "color": "#805737"
+    },
+    "uncommon": {
+      "name_en": "Uncommon",
+      "name_es": "Poco común",
+      "folder": "02-Poco comun",
+      "color_name_es": "Verde",
+      "color": "#397C49"
+    },
+    "rare": {
+      "name_en": "Rare",
+      "name_es": "Raro",
+      "folder": "03-Raro",
+      "color_name_es": "Azul",
+      "color": "#316DA8"
+    },
+    "veryrare": {
+      "name_en": "Very Rare",
+      "name_es": "Muy raro",
+      "folder": "04-Muy raro",
+      "color_name_es": "Morado",
+      "color": "#8059A3"
+    },
+    "visceral": {
+      "name_en": "Visceral",
+      "name_es": "Visceral",
+      "folder": "05-Visceral",
+      "color_name_es": "Rosa",
+      "color": "#B94F83"
+    }
+  },
+  "source": "https://deadbydaylight.wiki.gg/wiki/Rarities",
+  "hex_values": "approximate UI palette"
+}

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es" data-bs-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DBDspin</title>
+<link rel="icon" type="image/png" href="branding/dbdspin.png">
+<link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="src/ui.css">
+<link rel="stylesheet" href="src/animations.css">
+</head>
+<body data-role="neutral">
+<div class="startup" id="startup" role="status" aria-live="polite">
+  <div class="startup-inner">
+    <img class="startup-logo" id="startup-logo" src="branding/dbdspin.png" width="96" height="96" alt="" hidden>
+    <h1 class="startup-title">DBD<span>spin</span></h1>
+    <div class="startup-info" id="startup-info" hidden>
+      <p data-i18n="startupInfo">Ruletas de Dead by Daylight para tus partidas y directos.</p>
+      <strong data-i18n="startupEnjoy">¡Disfrútala!</strong>
+    </div>
+  </div>
+</div>
+<div class="shell" id="app-shell" inert aria-hidden="true">
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-head">
+      <span class="brand"><img src="branding/dbdspin.png" alt="" width="32" height="32">DBDspin</span>
+      <button class="btn btn-sm icon-btn" id="toggle-sidebar" type="button" aria-label="Contraer menú" title="Contraer menú">‹</button>
+    </div>
+    <nav id="roles" aria-label="Ruletas">
+      <div class="role-group">
+        <button type="button" class="btn role-button" data-role-button="killer" aria-expanded="false" aria-controls="killer-menu"><span class="role-title" data-i18n="killer">Killer</span><span class="chevron">⌄</span></button>
+        <div id="killer-menu" class="role-menu" aria-hidden="true" inert><div class="role-menu-inner" id="killer-menu-inner"></div></div>
+      </div>
+      <div class="role-group">
+        <button type="button" class="btn role-button" data-role-button="survivor" aria-expanded="false" aria-controls="survivor-menu"><span class="role-title" data-i18n="survivor">Superviviente</span><span class="chevron">⌄</span></button>
+        <div id="survivor-menu" class="role-menu" aria-hidden="true" inert><div class="role-menu-inner" id="survivor-menu-inner"></div></div>
+      </div>
+    </nav>
+    <div class="sidebar-footer">
+      <button class="btn icon-btn config-btn" id="settings-button" type="button" data-bs-toggle="modal" data-bs-target="#settings" title="Configuración" aria-label="Configuración"><span aria-hidden="true">⚙</span></button>
+      <div class="dropdown language-dropdown">
+        <button type="button" id="language-button" class="btn btn-sm dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false" data-i18n="language">Idioma</button>
+        <ul class="dropdown-menu dropdown-menu-dark">
+          <li><button class="dropdown-item" data-language="es" type="button">Español</button></li>
+          <li><button class="dropdown-item" data-language="en" type="button">English</button></li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar" id="roulette-topbar" hidden>
+      <div><h1 id="category-title">Perks de Killer</h1><p id="pool-info" class="info"></p></div>
+      <div class="controls">
+        <div id="context-control" hidden><label for="context-select" id="context-label" class="form-label"></label><select id="context-select" class="form-select form-select-sm"></select></div>
+        <div id="count-control"><label for="count-select" class="form-label" data-i18n="quantity">Cantidad</label><select id="count-select" class="form-select form-select-sm"></select></div>
+      </div>
+    </header>
+    <div class="wheel-stage" id="wheel-stage">
+      <div class="chooser-hint" id="chooser-hint">
+        <h1 data-i18n="chooseWheel">Elige una ruleta del menú lateral</h1>
+      </div>
+      <div class="wheel-wrap" id="wheel-wrap" data-i18n-title="gestureHint" hidden aria-hidden="true">
+        <canvas id="wheel" width="640" height="640" aria-label="Ruleta"></canvas>
+        <div id="wheel-icons" class="wheel-icons" aria-hidden="true"></div>
+        <div class="pointer" id="wheel-pointer" aria-hidden="true"></div>
+        <div class="wheel-center" id="wheel-center" aria-live="polite"><span class="center-placeholder" data-i18n="ready">Listo</span></div>
+      </div>
+      <section class="reveal-panel" id="reveal-panel" aria-labelledby="reveal-title" hidden>
+        <div class="reveal-header">
+          <h2 id="reveal-title" data-i18n="finalResults" tabindex="-1">Resultados</h2>
+          <button type="button" class="btn btn-outline-light btn-sm" id="back-to-wheel" data-i18n="backToWheel">Volver a la ruleta</button>
+        </div>
+        <div class="reveal-grid" id="reveal-grid"></div>
+        <div class="build-layout" id="build-layout" hidden></div>
+      </section>
+      <canvas id="confetti" class="confetti-layer" aria-hidden="true" hidden></canvas>
+    </div>
+    <footer class="bottom-bar" id="roulette-bottom" hidden>
+      <div class="result-strip" id="results" aria-live="polite"></div>
+      <div class="spin-actions">
+        <span id="gesture-hint" class="gesture-hint" data-i18n="gestureHint">Arrastra la ruleta hacia abajo para girar</span>
+        <button type="button" class="btn spin-button" id="spin" data-i18n="spin">Girar</button>
+      </div>
+    </footer>
+    <div class="error" id="error" role="alert" hidden></div>
+  </main>
+</div>
+<div class="modal fade" id="settings" tabindex="-1" aria-labelledby="settings-title" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable"><div class="modal-content">
+    <div class="modal-header"><h2 class="modal-title fs-5" id="settings-title" data-i18n="settings">Configuración</h2><button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+    <div class="modal-body">
+      <div class="mb-3"><label class="form-label" for="duration" data-i18n="duration">Duración del giro</label><select class="form-select" id="duration"><option value="5900" data-i18n="fast">Rápida · 5,9 s</option><option value="6600" data-i18n="normal">Normal · 6,6 s</option><option value="7600" data-i18n="slow">Lenta · 7,6 s</option></select></div>
+      <div class="form-check form-switch mb-3"><input class="form-check-input" type="checkbox" id="motion"><label class="form-check-label" for="motion" data-i18n="motion">Animación de giro</label></div>
+      <div class="form-check form-switch mb-3">
+        <input class="form-check-input" type="checkbox" id="empty-slot-enabled" aria-describedby="empty-slot-hint">
+        <label class="form-check-label" for="empty-slot-enabled" data-i18n="emptySlotEnabled">Permitir «Sin ítem»</label>
+        <div class="form-text" id="empty-slot-hint" data-i18n="emptySlotHint">Permite dejar un slot vacío en perks, addons, accesorios y ofrendas.</div>
+      </div>
+      <div class="mb-3">
+        <label class="form-label" for="empty-difficulty" data-i18n="emptyDifficulty">Dificultad · probabilidad de «Sin ítem»</label>
+        <select class="form-select" id="empty-difficulty" disabled>
+          <option value="1" data-i18n="emptyEasy">Fácil · 8,3 % (1/12)</option>
+          <option value="2" data-i18n="emptyMedium">Medio · 16,7 % (2/12)</option>
+          <option value="3" data-i18n="emptyHard">Difícil · 50 % (6/12)</option>
+          <option value="4" data-i18n="emptyHardcore">Hardcore · ≈67 % (8/12)</option>
+        </select>
+      </div>
+      <div class="sound-settings">
+        <div class="form-check form-switch mb-3"><input class="form-check-input" type="checkbox" id="sound-enabled"><label class="form-check-label" for="sound-enabled" data-i18n="soundEnabled">Efectos de sonido</label></div>
+        <div class="d-flex justify-content-between align-items-center"><label class="form-label mb-1" for="sound-volume" data-i18n="soundVolume">Volumen</label><output id="sound-value" for="sound-volume">55%</output></div>
+        <input type="range" id="sound-volume" class="form-range" min="0" max="100" step="1" value="55">
+        <button type="button" id="sound-preview" class="btn btn-outline-light btn-sm" data-i18n="soundPreview">Probar sonido</button>
+      </div>
+      <div class="settings-build-guide">
+        <p data-i18n="buildGuide">La build completa puede salir al seguir este orden de giros:</p>
+        <p class="build-guide-order" data-i18n="buildGuideOrder">Killer / Survi &gt; Perks &gt; Addons &gt; Ofrenda</p>
+      </div>
+      <div class="support-settings">
+        <h3 class="support-title" data-i18n="supportTitle">Apoya DBDspin</h3>
+        <p data-i18n="supportDescription">DBDspin es gratuito. Si te gusta, puedes apoyar su desarrollo con una donación voluntaria.</p>
+        <a class="btn btn-outline-light btn-sm support-link" id="support-link" target="_blank" rel="noopener noreferrer" data-i18n="donate" hidden>Donar en Ko-fi</a>
+        <span class="support-unavailable" id="support-unavailable" data-i18n="donateSoon">Donaciones próximamente</span>
+      </div>
+    </div>
+    <div class="modal-footer"><small class="app-version me-auto">DBDspin v0.11.0</small><button class="btn btn-secondary" type="button" data-bs-dismiss="modal" data-i18n="close">Cerrar</button></div>
+  </div></div>
+</div>
+<script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="data/runtime-data.js"></script>
+<script src="src/catalog.js"></script>
+<script src="src/roulette.js"></script>
+<script src="src/interaction.js"></script>
+<script src="src/confetti.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/build.js"></script>
+<script src="src/support.js"></script>
+<script src="src/ui.js"></script>
+</body>
+</html>
